@@ -1,0 +1,8 @@
+# Скопируйте в application-local.properties в корне проекта (рядом с pom.xml).
+# Этот файл не коммитится — в нём пароли и локальные секреты.
+
+# Пароль приложения для SMTP (Mail.ru и др.)
+spring.mail.password=your-smtp-password-here
+
+# Либо задайте переменную окружения MAIL_PASSWORD и оставьте в основном application.properties:
+# spring.mail.password=${MAIL_PASSWORD:}
